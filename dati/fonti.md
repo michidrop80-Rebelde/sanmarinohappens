@@ -116,3 +116,8 @@ Elenco ufficiale di tutte le giunte: https://www.interni.sm/pub2/InterniSM/Giunt
 - [ ] Pagine social delle singole federazioni sportive più attive
 - [ ] Associazioni culturali singole (dalla Consulta)
 - [ ] Locali/eventi serali, cinema
+
+- [ricerca 30/11/2026] **Soroptimist International Club di San Marino** — organizza eventi sociali (es. «Oltre lo schermo, oltre il silenzio» 30/11/2026, Teatro Concordia) e con Marlù la presentazione di «Intere» (11/12). Sito non trovato.
+- [ricerca 30/11/2026] **MAGG s.r.l. / Marlù (Fabbri.Ca, Montegiardino)** — sede di presentazioni libri (Totti 02/12/2026, Mapi Danna 11/12/2026); prenotazioni eventimagg@libero.it.
+- [ricerca 30/11/2026] **FESAM (Federazione Sammarinese Arti Marziali)** — organizza Fight Clubbing 46ª (19/12/2026); info@fesam.eu.
+- [ricerca 30/11/2026] **A.F.I.S. (Associazione Frontalieri Italia San Marino)** — incontri per frontalieri (03/12/2026, Sala Montelupo).
