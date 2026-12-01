@@ -272,3 +272,4 @@ Formato: `- [ ] <ISO> — <esito> — <id> — <mittente> — <riferimento>`
 - [x] 2026-11-23T11:17:50.356Z — approvato — 20261123-0749-M177 — Michele Morri @RebeldeRN — ⚠️ Consiglio Grande e Generale — sessioni di novembre
 - [ ] 2026-12-01T07:04:09.297Z — approvato — 20261130-2202-13 — Michele Morri @RebeldeRN — 🆕 «Sei e uno racconti» — Emanuele Ponziano
 - [ ] 2026-12-01T07:04:12.193Z — approvato — 20261130-2202-18 — Michele Morri @RebeldeRN — 🆕 «Sei e uno racconti» — Emanuele Ponziano
+- [ ] 2026-12-01T07:04:15.885Z — approvato — 20261130-2202-21 — Michele Morri @RebeldeRN — 🆕 «Sei e uno racconti» — Emanuele Ponziano
