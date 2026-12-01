@@ -284,3 +284,4 @@ Formato: `- [ ] <ISO> — <esito> — <id> — <mittente> — <riferimento>`
 - [ ] 2026-12-01T07:04:47.023Z — approvato — 20261130-2202-12 — Michele Morri @RebeldeRN — 🆕 Innuendo Experience — tributo ai Queen
 - [ ] 2026-12-01T07:04:48.778Z — approvato — 20261130-2202-M257 — Michele Morri @RebeldeRN — 🗑 Beer Fest «Idols 2000!» del 19/12
 - [ ] 2026-12-01T07:04:50.498Z — approvato — 20261130-2202-M95 — Michele Morri @RebeldeRN — 🗑 Beer Fest «Idols 2000!» del 19/12
+- [ ] 2026-12-01T07:04:52.406Z — approvato — 20261130-2202-M192 — Michele Morri @RebeldeRN — 🗑 Yoga «Ottobre Rosa»
