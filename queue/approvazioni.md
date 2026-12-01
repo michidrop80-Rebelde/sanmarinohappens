@@ -276,3 +276,4 @@ Formato: `- [ ] <ISO> — <esito> — <id> — <mittente> — <riferimento>`
 - [ ] 2026-12-01T07:04:19.278Z — approvato — 20261130-2202-22 — Michele Morri @RebeldeRN — 🆕 Tombole di Natale a Casole (serata del 07/12)
 - [ ] 2026-12-01T07:04:22.170Z — approvato — 20261130-2202-25 — Michele Morri @RebeldeRN — 🆕 Tombole di Natale a Casole (serata del 07/12)
 - [ ] 2026-12-01T07:04:28.000Z — approvato — 20261130-2202-26 — Michele Morri @RebeldeRN — 🆕 Tombole di Natale a Casole (serata del 07/12)
+- [ ] 2026-12-01T07:04:32.760Z — approvato — 20261130-2202-30 — Michele Morri @RebeldeRN — 🆕 Festa natalizia sotto i portici
