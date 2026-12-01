@@ -273,3 +273,4 @@ Formato: `- [ ] <ISO> — <esito> — <id> — <mittente> — <riferimento>`
 - [ ] 2026-12-01T07:04:09.297Z — approvato — 20261130-2202-13 — Michele Morri @RebeldeRN — 🆕 «Sei e uno racconti» — Emanuele Ponziano
 - [ ] 2026-12-01T07:04:12.193Z — approvato — 20261130-2202-18 — Michele Morri @RebeldeRN — 🆕 «Sei e uno racconti» — Emanuele Ponziano
 - [ ] 2026-12-01T07:04:15.885Z — approvato — 20261130-2202-21 — Michele Morri @RebeldeRN — 🆕 «Sei e uno racconti» — Emanuele Ponziano
+- [ ] 2026-12-01T07:04:19.278Z — approvato — 20261130-2202-22 — Michele Morri @RebeldeRN — 🆕 Tombole di Natale a Casole (serata del 07/12)
