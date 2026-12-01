@@ -1,0 +1,21 @@
+{
+ "tipo": "storia",
+ "data_pubblicazione": "2026-12-02",
+ "ora_pubblicazione": "07:00",
+ "titolo_evento": "Storie del 2 dicembre",
+ "immagini": [
+  "20261202_Storia_1.png",
+  "20261202_Storia_2.png",
+  "20261202_Storia_3.png"
+ ],
+ "user_tags": {
+  "20261202_Storia_2.png": [
+   {
+    "username": "giuntadicastello.domagnano",
+    "x": 0.5,
+    "y": 0.5
+   }
+  ]
+ },
+ "nota": "Catena 01/12/2026, Step 2-bis: 3 eventi del 02/12 → 3 storie singole. (1) Totti «OLTRE» 20:30 Fabbri.Ca Marlù, Montegiardino r.238; (2) «Stare al mondo», film «Un altro giro» 21:00 Sala Montelupo, Domagnano r.228 (tag Giunta di Castello di Domagnano dal registro); (3) Campionato 11ª giornata 21:15, 5 gare, r.219 (titolo senza «11ª»: il font non rende ª). Escluse: Natale delle Meraviglie r.166 (non aperto il 02/12), mostre r.245/246 (nessun orario), corsi r.177 e yoga r.192 (✅ ambiguo)."
+}
