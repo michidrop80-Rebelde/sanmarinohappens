@@ -279,3 +279,4 @@ Formato: `- [ ] <ISO> — <esito> — <id> — <mittente> — <riferimento>`
 - [ ] 2026-12-01T07:04:32.760Z — approvato — 20261130-2202-30 — Michele Morri @RebeldeRN — 🆕 Festa natalizia sotto i portici
 - [ ] 2026-12-01T07:04:34.913Z — approvato — 20261130-2202-46 — Michele Morri @RebeldeRN — 🆕 Festa natalizia sotto i portici
 - [ ] 2026-12-01T07:04:36.617Z — approvato — 20261130-2202-47 — Michele Morri @RebeldeRN — 🆕 Festa natalizia sotto i portici
+- [ ] 2026-12-01T07:04:43.347Z — approvato — 20261130-2202-48 — Michele Morri @RebeldeRN — 🆕 Innuendo Experience — tributo ai Queen
