@@ -270,18 +270,18 @@ Formato: `- [ ] <ISO> — <esito> — <id> — <mittente> — <riferimento>`
 - [x] 2026-11-23T11:17:46.492Z — approvato — 20261123-0749-D3 — Michele Morri @RebeldeRN — ⚠️ Consiglio Grande e Generale — sessioni di novembre
 - [x] 2026-11-23T11:17:48.640Z — approvato — 20261123-0749-M192 — Michele Morri @RebeldeRN — ⚠️ Consiglio Grande e Generale — sessioni di novembre
 - [x] 2026-11-23T11:17:50.356Z — approvato — 20261123-0749-M177 — Michele Morri @RebeldeRN — ⚠️ Consiglio Grande e Generale — sessioni di novembre
-- [ ] 2026-12-01T07:04:09.297Z — approvato — 20261130-2202-13 — Michele Morri @RebeldeRN — 🆕 «Sei e uno racconti» — Emanuele Ponziano
-- [ ] 2026-12-01T07:04:12.193Z — approvato — 20261130-2202-18 — Michele Morri @RebeldeRN — 🆕 «Sei e uno racconti» — Emanuele Ponziano
-- [ ] 2026-12-01T07:04:15.885Z — approvato — 20261130-2202-21 — Michele Morri @RebeldeRN — 🆕 «Sei e uno racconti» — Emanuele Ponziano
-- [ ] 2026-12-01T07:04:19.278Z — approvato — 20261130-2202-22 — Michele Morri @RebeldeRN — 🆕 Tombole di Natale a Casole (serata del 07/12)
-- [ ] 2026-12-01T07:04:22.170Z — approvato — 20261130-2202-25 — Michele Morri @RebeldeRN — 🆕 Tombole di Natale a Casole (serata del 07/12)
-- [ ] 2026-12-01T07:04:28.000Z — approvato — 20261130-2202-26 — Michele Morri @RebeldeRN — 🆕 Tombole di Natale a Casole (serata del 07/12)
-- [ ] 2026-12-01T07:04:32.760Z — approvato — 20261130-2202-30 — Michele Morri @RebeldeRN — 🆕 Festa natalizia sotto i portici
-- [ ] 2026-12-01T07:04:34.913Z — approvato — 20261130-2202-46 — Michele Morri @RebeldeRN — 🆕 Festa natalizia sotto i portici
-- [ ] 2026-12-01T07:04:36.617Z — approvato — 20261130-2202-47 — Michele Morri @RebeldeRN — 🆕 Festa natalizia sotto i portici
-- [ ] 2026-12-01T07:04:43.347Z — approvato — 20261130-2202-48 — Michele Morri @RebeldeRN — 🆕 Innuendo Experience — tributo ai Queen
-- [ ] 2026-12-01T07:04:45.320Z — approvato — 20261130-2202-M256 — Michele Morri @RebeldeRN — 🆕 Innuendo Experience — tributo ai Queen
-- [ ] 2026-12-01T07:04:47.023Z — approvato — 20261130-2202-12 — Michele Morri @RebeldeRN — 🆕 Innuendo Experience — tributo ai Queen
-- [ ] 2026-12-01T07:04:48.778Z — approvato — 20261130-2202-M257 — Michele Morri @RebeldeRN — 🗑 Beer Fest «Idols 2000!» del 19/12
-- [ ] 2026-12-01T07:04:50.498Z — approvato — 20261130-2202-M95 — Michele Morri @RebeldeRN — 🗑 Beer Fest «Idols 2000!» del 19/12
-- [ ] 2026-12-01T07:04:52.406Z — approvato — 20261130-2202-M192 — Michele Morri @RebeldeRN — 🗑 Yoga «Ottobre Rosa»
+- [x] 2026-12-01T07:04:09.297Z — approvato — 20261130-2202-13 — Michele Morri @RebeldeRN — 🆕 «Sei e uno racconti» — Emanuele Ponziano
+- [x] 2026-12-01T07:04:12.193Z — approvato — 20261130-2202-18 — Michele Morri @RebeldeRN — 🆕 «Sei e uno racconti» — Emanuele Ponziano
+- [x] 2026-12-01T07:04:15.885Z — approvato — 20261130-2202-21 — Michele Morri @RebeldeRN — 🆕 «Sei e uno racconti» — Emanuele Ponziano
+- [x] 2026-12-01T07:04:19.278Z — approvato — 20261130-2202-22 — Michele Morri @RebeldeRN — 🆕 Tombole di Natale a Casole (serata del 07/12)
+- [x] 2026-12-01T07:04:22.170Z — approvato — 20261130-2202-25 — Michele Morri @RebeldeRN — 🆕 Tombole di Natale a Casole (serata del 07/12)
+- [x] 2026-12-01T07:04:28.000Z — approvato — 20261130-2202-26 — Michele Morri @RebeldeRN — 🆕 Tombole di Natale a Casole (serata del 07/12)
+- [x] 2026-12-01T07:04:32.760Z — approvato — 20261130-2202-30 — Michele Morri @RebeldeRN — 🆕 Festa natalizia sotto i portici
+- [x] 2026-12-01T07:04:34.913Z — approvato — 20261130-2202-46 — Michele Morri @RebeldeRN — 🆕 Festa natalizia sotto i portici
+- [x] 2026-12-01T07:04:36.617Z — approvato — 20261130-2202-47 — Michele Morri @RebeldeRN — 🆕 Festa natalizia sotto i portici
+- [x] 2026-12-01T07:04:43.347Z — approvato — 20261130-2202-48 — Michele Morri @RebeldeRN — 🆕 Innuendo Experience — tributo ai Queen
+- [x] 2026-12-01T07:04:45.320Z — approvato — 20261130-2202-M256 — Michele Morri @RebeldeRN — 🆕 Innuendo Experience — tributo ai Queen
+- [x] 2026-12-01T07:04:47.023Z — approvato — 20261130-2202-12 — Michele Morri @RebeldeRN — 🆕 Innuendo Experience — tributo ai Queen
+- [x] 2026-12-01T07:04:48.778Z — approvato — 20261130-2202-M257 — Michele Morri @RebeldeRN — 🗑 Beer Fest «Idols 2000!» del 19/12
+- [x] 2026-12-01T07:04:50.498Z — approvato — 20261130-2202-M95 — Michele Morri @RebeldeRN — 🗑 Beer Fest «Idols 2000!» del 19/12
+- [x] 2026-12-01T07:04:52.406Z — approvato — 20261130-2202-M192 — Michele Morri @RebeldeRN — 🗑 Yoga «Ottobre Rosa»
