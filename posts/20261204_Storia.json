@@ -1,0 +1,28 @@
+{
+  "tipo": "storia",
+  "data_pubblicazione": "2026-12-04",
+  "ora_pubblicazione": "07:00",
+  "titolo_evento": "Storie del 4 dicembre",
+  "immagini": [
+    "20261204_Storia_1.png",
+    "20261204_Storia_2.png",
+    "20261204_Storia_3.png"
+  ],
+  "user_tags": {
+    "20261204_Storia_1.png": [
+      {
+        "username": "istituticulturali",
+        "x": 0.5,
+        "y": 0.5
+      }
+    ],
+    "20261204_Storia_2.png": [
+      {
+        "username": "sanmarinoteatro",
+        "x": 0.5,
+        "y": 0.5
+      }
+    ]
+  },
+  "nota": "Catena 03/12/2026, Step 2-bis: 5 eventi del 04/12 → 2 storie doppie + 1 singola. (1) Sea of Sound 18:00 Palazzo SUMS r.167 + «Sei e uno racconti» 18:30 Centro Sociale di Fiorentino r.259; (2) Martelli «Lu Santo Jullare Francesco» 21:00 Teatro Titano r.127 + Teatro Vivo «Dungeon World» 21:00 Auditorium Little Tony r.181; (3) ASFA «Incontro con l'autore» 21:00 Dogana r.231, ultima serata (Cristina Garzone «Sguardo ad Oriente», RTV e5253). Tag: Istituti Culturali (storia 1), San Marino Teatro (storia 2); Vo.Ci. e ASFA da-cercare. Escluse: Natale delle Meraviglie r.166, mostre r.245/246 (nessun orario per il 04/12), corsi r.177 e yoga r.192 (✅ ambiguo)."
+}
