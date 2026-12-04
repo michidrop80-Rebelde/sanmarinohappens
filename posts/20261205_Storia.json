@@ -1,0 +1,40 @@
+{
+ "tipo": "storia",
+ "data_pubblicazione": "2026-12-05",
+ "ora_pubblicazione": "07:00",
+ "titolo_evento": "Storie del 5 dicembre",
+ "immagini": [
+  "20261205_Storia_1.png",
+  "20261205_Storia_2.png",
+  "20261205_Storia_3.png"
+ ],
+ "user_tags": {
+  "20261205_Storia_1.png": [
+   {
+    "username": "visitsanmarino",
+    "x": 0.35,
+    "y": 0.82
+   },
+   {
+    "username": "fsgc_official",
+    "x": 0.65,
+    "y": 0.82
+   }
+  ],
+  "20261205_Storia_2.png": [
+   {
+    "username": "fsgc_official",
+    "x": 0.5,
+    "y": 0.82
+   }
+  ],
+  "20261205_Storia_3.png": [
+   {
+    "username": "sanmarinoteatro",
+    "x": 0.5,
+    "y": 0.78
+   }
+  ]
+ },
+ "nota": "Catena 04/12/2026, Step 2-bis: 5 eventi del 05/12 → 2 storie doppie + 1 singola. (1) Il Natale delle Meraviglie 10:30 Centro Storico r.166 + Campionato sammarinese 15:00 r.220 (Libertas-Pennarossa, Faetano-Tre Penne, SM Academy-Cailungo, fsgc.sm ricontrollato 04/12); (2) Aspetta il Natale con noi! 16:00 BattiCinque Borgo Maggiore r.260 + San Marino vs Gibilterra 17:30 Acquaviva r.239; (3) Concerto a lume di candela 21:00 Teatro Titano r.252 (CTA chiusura). Tag: Visit San Marino (org. Ufficio del Turismo), FSGC, San Marino Teatro (alias Teatro Titano); BattiCinque/Virtusbike da-cercare, nessun tag. Tag doppie a y 0.82 per non coprire la seconda descrizione. Escluse: mostre r.245/246/167 (nessun orario per il 05/12 nelle storie), corsi r.177 e yoga r.192 (✅ ambiguo)."
+}
