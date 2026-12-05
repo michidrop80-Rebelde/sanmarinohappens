@@ -1,0 +1,35 @@
+{
+ "tipo": "storia",
+ "data_pubblicazione": "2026-12-06",
+ "ora_pubblicazione": "07:00",
+ "titolo_evento": "Storie del 6 dicembre",
+ "immagini": [
+  "20261206_Storia_1.png",
+  "20261206_Storia_2.png",
+  "20261206_Storia_3.png"
+ ],
+ "user_tags": {
+  "20261206_Storia_1.png": [
+   {
+    "username": "visitsanmarino",
+    "x": 0.5,
+    "y": 0.78
+   }
+  ],
+  "20261206_Storia_2.png": [
+   {
+    "username": "fsgc_official",
+    "x": 0.5,
+    "y": 0.78
+   }
+  ],
+  "20261206_Storia_3.png": [
+   {
+    "username": "sanmarinoteatro",
+    "x": 0.5,
+    "y": 0.78
+   }
+  ]
+ },
+ "nota": "Catena 05/12/2026, Step 2-bis: 3 eventi del 06/12 → 3 storie singole (mazzo singolo pag. 4-6). (1) Il Natale delle Meraviglie 10:30 Centro Storico r.166 (05-08/12 nelle date della nota); (2) Campionato sammarinese 12ª giornata 15:00 r.220: Folgore-Cosmos, Juvenes Dogana-Domagnano, Virtus-Murata, La Fiorita-Tre Fiori + 18:30 Fiorentino-San Giovanni (fsgc.sm ricontrollato 05/12); (3) Nuzzo e Di Biase 21:00 Teatro Nuovo r.182 (CTA chiusura). Tag: Visit San Marino (org. Ufficio del Turismo), FSGC, San Marino Teatro. Escluse: mostre r.167/245/246 (nessun orario per il 06/12 come nei giorni scorsi), corsi r.177 e yoga r.192 (✅ ambiguo)."
+}
