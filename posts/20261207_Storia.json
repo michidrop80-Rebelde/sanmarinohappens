@@ -1,0 +1,28 @@
+{
+ "tipo": "storia",
+ "data_pubblicazione": "2026-12-07",
+ "ora_pubblicazione": "07:00",
+ "titolo_evento": "Storie del 7 dicembre",
+ "immagini": [
+  "20261207_Storia_1.png",
+  "20261207_Storia_2.png",
+  "20261207_Storia_3.png"
+ ],
+ "user_tags": {
+  "20261207_Storia_1.png": [
+   {
+    "username": "visitsanmarino",
+    "x": 0.5,
+    "y": 0.78
+   }
+  ],
+  "20261207_Storia_2.png": [
+   {
+    "username": "sanmarinoteatro",
+    "x": 0.5,
+    "y": 0.78
+   }
+  ]
+ },
+ "nota": "Catena 06/12/2026, Step 2-bis: 3 eventi del 07/12 → 3 storie singole (mazzo singolo pag. 7-9). (1) Il Natale delle Meraviglie 10:30 Centro Storico r.166 (05-08/12 nelle date della nota); (2) Ragazza Blu 19:00 Teatro Titano r.261, descrizione dalla scheda sanmarinoteatro.sm; (3) Tombole di Natale a Casole 19:30 (tombola 21:00) r.262 (CTA chiusura, nessun tag: Comitato Festa di Casole non è nel registro). Escluse: mostre r.167/245/246 (nessun orario/apertura confermata per lunedì 07/12), corsi r.177 e yoga r.192 (✅ ambiguo)."
+}
