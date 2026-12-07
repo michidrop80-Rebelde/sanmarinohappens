@@ -1,0 +1,27 @@
+{
+ "tipo": "storia",
+ "data_pubblicazione": "2026-12-08",
+ "ora_pubblicazione": "07:00",
+ "titolo_evento": "Storie dell'8 dicembre",
+ "immagini": [
+  "20261208_Storia_1.png",
+  "20261208_Storia_2.png"
+ ],
+ "user_tags": {
+  "20261208_Storia_1.png": [
+   {
+    "username": "visitsanmarino",
+    "x": 0.5,
+    "y": 0.78
+   }
+  ],
+  "20261208_Storia_2.png": [
+   {
+    "username": "sanmarinoteatro",
+    "x": 0.5,
+    "y": 0.78
+   }
+  ]
+ },
+ "nota": "Catena 07/12/2026, Step 2-bis: 2 eventi del 08/12 → 2 storie singole (mazzo singolo pag. 10-11). (1) Il Natale delle Meraviglie 10:30 Centro Storico r.166 (05-08/12, riconfermato su visitsanmarino 07/12); (2) Sapore di sale 16:30 Teatro Concordia r.128, descrizione dal box storia approvato (CTA chiusura). Escluse: mostre r.167/245/246 (nessuna apertura confermata per martedì 08/12), corsi r.177 e yoga r.192 (da non usare)."
+}
