@@ -329,9 +329,12 @@ c'è davvero qualcosa da sistemare.
 ### Step 5 — Commit + push
 (Committa SOLO le buste sopravvissute al cancello: le ❌ le hai già tolte da `posts/`, quindi
 `git add posts/` prende in automatico solo le buste ✅/⚠️.)
+Insieme alle buste va **sempre** anche il registro master: le guardie su GitHub
+(`guardia-imminenti`) e il giro in cloud leggono la copia online. Dal 21/11 al 08/12/2026
+non ci andava e su GitHub il master era fermo al 20/11 (22 righe in meno).
 ```bash
 cd "$(git rev-parse --show-toplevel)"
-git add posts/
+git add posts/ dati/calendario/master.md
 git commit -m "Metti in coda [<tipo>]: <titolo> (pub AAAA-MM-GG)"
 ```
 Per il push, leggi il token e usalo SOLO al volo (mai in `git config`):
