@@ -1,0 +1,19 @@
+{
+ "tipo": "storia",
+ "data_pubblicazione": "2026-12-09",
+ "ora_pubblicazione": "07:00",
+ "titolo_evento": "Storie del 9 dicembre",
+ "immagini": [
+  "20261209_Storia_1.png"
+ ],
+ "user_tags": {
+  "20261209_Storia_1.png": [
+   {
+    "username": "fsgc_official",
+    "x": 0.5,
+    "y": 0.78
+   }
+  ]
+ },
+ "nota": "Catena 08/12/2026, Step 2-bis: 1 evento il 09/12 → 1 storia singola (mazzo singolo pag. 12), CTA di chiusura. Coppa Titano quarti r.240, 4 gare 20:45 (fonte fsgc.sm 08/12). Esclusi: Natale delle Meraviglie r.166 (09/12 non è fra le date della nota), mostre r.167/245/246 (nessuna apertura confermata per mercoledì), corsi r.177 e yoga r.192 (da non usare)."
+}
