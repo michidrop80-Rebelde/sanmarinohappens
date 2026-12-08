@@ -32,16 +32,35 @@ Chiama `controllo-imminenti.py` e si regola sul suo codice di uscita:
     2  -> 🔴 c'era da lavorare e nessuno ha lavorato: o la catena non è partita
           (Mac spento) o è partita e ha fallito.
 
+Quando NON vale la pena di parlare: il giro partito in ritardo (08/12/2026)
+---------------------------------------------------------------------------
+GitHub fa partire i `schedule` quando ha posto, non all'ora scritta. A inizio
+dicembre 2026 il giro delle 19:30 è partito alle 16:14, alle 02:12, alle 01:25,
+alle 01:30, alle 07:11: 5 avvisi falsi su 6. Dopo mezzanotte «oggi» è già il
+giorno dopo, quindi la guardia guarda domani e dopodomani **prima** che la catena
+di quella sera li abbia preparati, e suona su un lavoro non ancora dovuto.
+
+Per questo l'avviso parte solo se il giro cade **fra le 19:00 e mezzanotte, ora
+italiana**. Fuori da quella fascia il referto finisce nel log di Actions e
+Telegram tace. I buchi veri non restano scoperti: li segna il robot di
+pubblicazione (`publish.py` → `dati/buchi-copertura.md`) quando non trova
+niente da pubblicare.
+
 Uso
 ---
-    python3 scripts/avviso-imminenti.py            # manda davvero
-    python3 scripts/avviso-imminenti.py --prova    # stampa e basta, non manda
+    python3 scripts/avviso-imminenti.py                 # manda davvero
+    python3 scripts/avviso-imminenti.py --prova         # stampa e basta, non manda
+    python3 scripts/avviso-imminenti.py --forza         # manda anche fuori fascia
+    python3 scripts/avviso-imminenti.py --prova --ora 2026-12-08T07:11
+                                                        # prova come se fosse quell'ora
 """
 
+import datetime
 import os
 import pathlib
 import subprocess
 import sys
+from zoneinfo import ZoneInfo
 
 REPO = pathlib.Path(__file__).resolve().parent.parent
 GUARDIA = REPO / "scripts" / "controllo-imminenti.py"
@@ -50,6 +69,22 @@ TOKEN = os.getenv("TELEGRAM_BOT_TOKEN")
 CHAT_ID = os.getenv("TELEGRAM_CHAT_ID")
 
 LIMITE_TELEGRAM = 3500  # il limite vero è 4096: si tiene margine per l'intestazione
+
+ROMA = ZoneInfo("Europe/Rome")
+FASCIA_DALLE = 19  # la catena parte alle 18:30 e di solito finisce entro le 19
+FASCIA_ALLE = 24   # dopo mezzanotte «oggi» è già il giorno dopo
+
+
+def ora_italiana():
+    """L'ora di adesso in Italia, o quella passata con --ora (solo per provare)."""
+    if "--ora" in sys.argv:
+        valore = sys.argv[sys.argv.index("--ora") + 1]
+        return datetime.datetime.fromisoformat(valore).replace(tzinfo=ROMA)
+    return datetime.datetime.now(ROMA)
+
+
+def in_fascia(adesso):
+    return FASCIA_DALLE <= adesso.hour < FASCIA_ALLE
 
 
 def manda_telegram(testo):
@@ -111,6 +146,9 @@ def _corpo_per_michele(referto):
 
 def main():
     prova = "--prova" in sys.argv
+    forza = "--forza" in sys.argv
+    adesso = ora_italiana()
+    fuori_fascia = not in_fascia(adesso) and not forza
 
     esito = subprocess.run(
         [sys.executable, str(GUARDIA)],
@@ -134,6 +172,13 @@ def main():
                  f"{(esito.stderr or referto)[:1200]}")
         manda_telegram(testo) if not prova else print("\n[PROVA] avrei mandato:\n" + testo)
         return 1
+
+    if fuori_fascia and codice in (1, 2):
+        print(f"\n→ Giro partito alle {adesso.strftime('%H:%M del %d/%m')} (ora italiana): "
+              f"fuori dalla fascia {FASCIA_DALLE}:00–24:00. GitHub l'ha fatto partire fuori "
+              f"orario, e a quest'ora la catena serale non ha ancora preparato questi "
+              f"giorni: l'avviso sarebbe falso. Nessun Telegram.")
+        return 0
 
     if codice == 0:
         print("\n→ Niente da segnalare: nessun Telegram. (È il comportamento giusto: un "
