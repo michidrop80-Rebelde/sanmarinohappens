@@ -334,7 +334,8 @@ Insieme alle buste va **sempre** anche il registro master: le guardie su GitHub
 non ci andava e su GitHub il master era fermo al 20/11 (22 righe in meno).
 ```bash
 cd "$(git rev-parse --show-toplevel)"
-git add posts/ dati/calendario/master.md
+git add posts/
+git add dati/calendario/master.md
 git commit -m "Metti in coda [<tipo>]: <titolo> (pub AAAA-MM-GG)"
 ```
 Per il push, leggi il token e usalo SOLO al volo (mai in `git config`):

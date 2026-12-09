@@ -90,7 +90,8 @@ prima che esistesse il file e vanno considerate valide allo stesso modo.
 ### Step 2-bis — Archivia le righe elaborate (non cancellarle)
 Appena hai deciso cosa fare, segna le righe usate da `- [ ]` a `- [x]` e committa:
 ```bash
-git add queue/approvazioni.md dati/calendario/master.md
+git add queue/approvazioni.md
+git add dati/calendario/master.md
 git commit -m "Approvazioni elaborate: N righe"
 git pull --rebase origin main && git push origin HEAD:main
 ```
