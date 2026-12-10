@@ -1,0 +1,28 @@
+{
+ "tipo": "storia",
+ "data_pubblicazione": "2026-12-11",
+ "ora_pubblicazione": "07:00",
+ "titolo_evento": "Storie dell'11 dicembre",
+ "immagini": [
+  "20261211_Storia_1.png",
+  "20261211_Storia_2.png",
+  "20261211_Storia_3.png"
+ ],
+ "user_tags": {
+  "20261211_Storia_2.png": [
+   {
+    "username": "castelloserravalle.rsm",
+    "x": 0.5,
+    "y": 0.78
+   }
+  ],
+  "20261211_Storia_3.png": [
+   {
+    "username": "fsgc_official",
+    "x": 0.5,
+    "y": 0.78
+   }
+  ]
+ },
+ "nota": "Catena 10/12/2026, Step 2-bis: 3 storie singole (mazzo singolo pag. 14,1,2). (1) Intere 20:30 r.264 (la pagina RTV e5312 ora dà 404; confermato 10/12 da comunicato RTV a299648, libertas, Tribuna Politica Web); (2) A rubè poch 21:00 r.194; (3) Juvenes Dogana vs San Marino Academy 21:15 r.221 (fsgc.sm 10/12). Esclusi: mostre, Natale delle Meraviglie (non fra le date dell'11)."
+}
