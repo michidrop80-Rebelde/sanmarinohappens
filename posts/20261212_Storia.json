@@ -1,0 +1,45 @@
+{
+ "tipo": "storia",
+ "data_pubblicazione": "2026-12-12",
+ "ora_pubblicazione": "07:00",
+ "titolo_evento": "Storie del 12 dicembre",
+ "immagini": [
+  "20261212_Storia_1.png",
+  "20261212_Storia_2.png",
+  "20261212_Storia_3.png"
+ ],
+ "user_tags": {
+  "20261212_Storia_1.png": [
+   {
+    "username": "visitsanmarino",
+    "x": 0.3,
+    "y": 0.82
+   },
+   {
+    "username": "fsgc_official",
+    "x": 0.7,
+    "y": 0.82
+   }
+  ],
+  "20261212_Storia_2.png": [
+   {
+    "username": "istituticulturali",
+    "x": 0.3,
+    "y": 0.82
+   },
+   {
+    "username": "castelloserravalle.rsm",
+    "x": 0.7,
+    "y": 0.82
+   }
+  ],
+  "20261212_Storia_3.png": [
+   {
+    "username": "sanmarinoteatro",
+    "x": 0.5,
+    "y": 0.78
+   }
+  ]
+ },
+ "nota": "Catena 11/12/2026: 5 eventi = 2 storie doppie (mazzo doppio pag. 11,12) + 1 singola (pag. 3). r.166, 221 (fsgc.sm 11/12), 245, 194, 226."
+}
