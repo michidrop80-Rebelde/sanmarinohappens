@@ -1,0 +1,16 @@
+{
+  "feed": {
+    "bloccato_dal": "2026-12-12T07:01:47.484521+01:00",
+    "ultimo_blocco": "2026-12-12T07:01:47.484521+01:00",
+    "riprova_dopo": "2026-12-13T07:01:47.484521+01:00",
+    "tentativi_falliti": 1,
+    "motivo": "esito non verificabile"
+  },
+  "storie": {
+    "bloccato_dal": "2026-12-12T07:01:52.128935+01:00",
+    "ultimo_blocco": "2026-12-12T07:01:52.128935+01:00",
+    "riprova_dopo": "2026-12-13T07:01:52.128935+01:00",
+    "tentativi_falliti": 1,
+    "motivo": "esito non verificabile"
+  }
+}
