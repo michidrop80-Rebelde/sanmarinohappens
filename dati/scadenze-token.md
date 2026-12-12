@@ -9,6 +9,7 @@ una volta l'anno: i token si rigenerano di rado).
 | Token | Dove vive | Creato | Scade | A cosa serve |
 |-------|-----------|--------|-------|--------------|
 | `CLAUDE_CODE_OAUTH_TOKEN` | Segreti Actions del repo `sanmarinohappens` | 06/09/2026 | **06/09/2027** | Far girare Claude Code nei workflow in cloud usando l'abbonamento (non il consumo API). Si rigenera con `claude setup-token` sul Mac di Michele e si aggiorna nel segreto — **su una riga sola, senza a-capo**. |
+| `INSTAGRAM_TOKEN` | Segreti Actions del repo `sanmarinohappens` | 12/12/2026 | **10/02/2027** | Pubblicare su Instagram. Dura 60 giorni. Si rifà da developers.facebook.com → app 928486803611116 → menu a sinistra **«Configurazione dell'API con login di Instagram»** (non «Unified login») → «Genera token»; Claude lo mette nel segreto. Scaduto l'11/12/2026 senza avviso: Instagram fermo un giorno. |
 
 ⚠️ Il token OAuth di Claude **non avvisa prima di scadere**: quando scade, i workflow in cloud
 smettono di autenticarsi (`Invalid auth token`). Rigenerarlo qualche giorno prima del 06/09/2027.

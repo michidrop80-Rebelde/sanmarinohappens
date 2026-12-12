@@ -8,6 +8,14 @@
       "rigenera_con": "claude setup-token sul Mac di Michele, poi incolla il nuovo valore nel segreto su UNA RIGA SOLA (nessun a-capo)",
       "se_scade": "i workflow in cloud non si autenticano piu' (Invalid auth token) e la catena smette di girare",
       "anticipo_giorni": 21
+    },
+    {
+      "nome": "INSTAGRAM_TOKEN",
+      "scade": "2027-02-10",
+      "dove": "Segreti Actions del repo sanmarinohappens",
+      "rigenera_con": "developers.facebook.com/apps/928486803611116 -> menu a sinistra 'Configurazione dell'API con login di Instagram' (NON 'API setup with Unified login') -> 'Genera token' accanto a sanmarinohappens; Claude lo mette nel segreto con gh secret set",
+      "se_scade": "Instagram smette di pubblicare (Session has expired), Facebook continua; il freno IG si arma e il giorno resta scoperto",
+      "anticipo_giorni": 21
     }
   ]
 }
