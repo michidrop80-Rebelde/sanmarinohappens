@@ -1,0 +1,35 @@
+{
+ "tipo": "storia",
+ "data_pubblicazione": "2026-12-13",
+ "ora_pubblicazione": "07:00",
+ "titolo_evento": "Storie del 13 dicembre",
+ "immagini": [
+  "20261213_Storia_1.png",
+  "20261213_Storia_2.png",
+  "20261213_Storia_3.png"
+ ],
+ "user_tags": {
+  "20261213_Storia_1.png": [
+   {
+    "username": "visitsanmarino",
+    "x": 0.5,
+    "y": 0.78
+   }
+  ],
+  "20261213_Storia_2.png": [
+   {
+    "username": "fsgc_official",
+    "x": 0.5,
+    "y": 0.78
+   }
+  ],
+  "20261213_Storia_3.png": [
+   {
+    "username": "sanmarinoteatro",
+    "x": 0.5,
+    "y": 0.78
+   }
+  ]
+ },
+ "nota": "Catena 12/12/2026: 3 storie singole (pag. 4-6). r.166, 221, 226; fonti visitsanmarino e fsgc ricontrollate 12/12."
+}
