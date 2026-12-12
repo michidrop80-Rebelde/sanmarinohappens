@@ -1,0 +1,60 @@
+name: Rinnovo token Instagram
+
+# Il token IG dura 60 giorni: l'11/12/2026 e' scaduto senza avviso e il 12/12
+# Instagram e' rimasto fermo. Questo giro lo allunga due volte al mese, cosi' non
+# arriva mai alla scadenza. Ogni rinnovo da' una chiave diversa, che va rimessa nel
+# segreto INSTAGRAM_TOKEN: per farlo serve GH_SEGRETI_TOKEN (chiave GitHub
+# «fine-grained» solo per questo repo, permesso «Secrets: read and write»).
+# Il vecchio token resta valido fino alla sua scadenza: se un passo fallisce la
+# pubblicazione non si ferma, arriva solo un Telegram.
+on:
+  schedule:
+    # Il 1° e il 15 di ogni mese, 04:00 UTC. Meta rinnova solo token con almeno 24 ore.
+    - cron: '0 4 1,15 * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write   # per ricommittare le date di scadenza aggiornate
+
+# Mai insieme alla pubblicazione: il segreto cambia, meglio che nessuno lo stia usando.
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  rinnova:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Rinnova il token con Meta e provalo
+        env:
+          INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}
+        run: python3 scripts/rinnova-token-ig.py --uscita "$RUNNER_TEMP/ig-nuovo.txt"
+
+      - name: Metti il token nuovo nel segreto INSTAGRAM_TOKEN
+        env:
+          GH_TOKEN: ${{ secrets.GH_SEGRETI_TOKEN }}
+        run: |
+          gh secret set INSTAGRAM_TOKEN --repo "$GITHUB_REPOSITORY" < "$RUNNER_TEMP/ig-nuovo.txt"
+          rm -f "$RUNNER_TEMP/ig-nuovo.txt"
+          echo "✅ Segreto INSTAGRAM_TOKEN aggiornato."
+
+      - name: Salva le nuove date di scadenza
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "GitHub Action"
+          git add dati/scadenze-token.json metriche/storico.json
+          git commit -m "Token Instagram rinnovato in automatico $(date +%Y-%m-%d)" || echo "Niente da committare"
+          git pull --rebase origin main
+          git push origin HEAD:main
+
+      - name: Avvisa su Telegram se qualcosa e' andato storto
+        if: failure()
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          curl -s -X POST "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage" \
+            --data-urlencode "chat_id=${TELEGRAM_CHAT_ID}" \
+            --data-urlencode "text=⚠️ SMH: il rinnovo automatico del token Instagram non e' riuscito. Instagram per ora pubblica ancora (il vecchio token vale fino alla sua scadenza). Dettagli: ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}" > /dev/null
