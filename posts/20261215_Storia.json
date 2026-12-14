@@ -1,0 +1,20 @@
+{
+ "tipo": "storia",
+ "data_pubblicazione": "2026-12-15",
+ "ora_pubblicazione": "07:00",
+ "titolo_evento": "Storie del 15 dicembre",
+ "immagini": [
+  "20261215_Storia_1.png",
+  "20261215_Storia_2.png"
+ ],
+ "user_tags": {
+  "20261215_Storia_2.png": [
+   {
+    "username": "fsgc_official",
+    "x": 0.5,
+    "y": 0.78
+   }
+  ]
+ },
+ "nota": "Catena 14/12/2026, Step 2-bis: 2 eventi il 15/12 → 2 storie singole (mazzo singolo pag. 7-8), in ordine d'orario, CTA di chiusura sull'ultima. (1) I nostri cimiteri r.263, 20:30 Casa del Castello, Faetano (RTV e5315 ricontrollata 14/12: confermata; annullati 16 e 17/12); nessun tag (organizzatori non nel registro). (2) Coppa Titano r.240 Tre Fiori vs Domagnano 20:45 Stadio di Fiorentino (fsgc.sm 14/12). Esclusi: Natale delle Meraviglie r.166 (15/12 non è fra le date), mostre r.167/245/246/269/270 (nessuna data specifica), corsi r.177 e yoga r.192 (da non usare)."
+}
