@@ -285,20 +285,20 @@ Formato: `- [ ] <ISO> — <esito> — <id> — <mittente> — <riferimento>`
 - [x] 2026-12-01T07:04:48.778Z — approvato — 20261130-2202-M257 — Michele Morri @RebeldeRN — 🗑 Beer Fest «Idols 2000!» del 19/12
 - [x] 2026-12-01T07:04:50.498Z — approvato — 20261130-2202-M95 — Michele Morri @RebeldeRN — 🗑 Beer Fest «Idols 2000!» del 19/12
 - [x] 2026-12-01T07:04:52.406Z — approvato — 20261130-2202-M192 — Michele Morri @RebeldeRN — 🗑 Yoga «Ottobre Rosa»
-- [ ] 2026-12-14T06:54:40.528Z — approvato — 20261214-0418-01 — Michele Morri @RebeldeRN — 🆕 Nata Diva · mostra su Renata Tebaldi
-- [ ] 2026-12-14T06:54:42.514Z — approvato — 20261214-0418-02 — Michele Morri @RebeldeRN — 🆕 Nata Diva · mostra su Renata Tebaldi
-- [ ] 2026-12-14T06:54:44.231Z — approvato — 20261214-0418-03 — Michele Morri @RebeldeRN — 🆕 Nata Diva · mostra su Renata Tebaldi
-- [ ] 2026-12-14T06:54:54.561Z — approvato — 20261214-0418-04 — Michele Morri @RebeldeRN — 🆕 La grande arte al cinema · L'ultimo Tiziano
-- [ ] 2026-12-14T06:54:56.397Z — approvato — 20261214-0418-05 — Michele Morri @RebeldeRN — 🆕 La grande arte al cinema · L'ultimo Tiziano
-- [ ] 2026-12-14T06:54:58.156Z — approvato — 20261214-0418-06 — Michele Morri @RebeldeRN — 🆕 La grande arte al cinema · L'ultimo Tiziano
-- [ ] 2026-12-14T06:55:05.359Z — approvato — 20261214-0418-07 — Michele Morri @RebeldeRN — 🆕 IMS · Concerto di Natale «Once Upon a Time… Christmas»
-- [ ] 2026-12-14T06:55:06.903Z — approvato — 20261214-0418-08 — Michele Morri @RebeldeRN — 🆕 IMS · Concerto di Natale «Once Upon a Time… Christmas»
-- [ ] 2026-12-14T06:55:08.670Z — approvato — 20261214-0418-09 — Michele Morri @RebeldeRN — 🆕 IMS · Concerto di Natale «Once Upon a Time… Christmas»
-- [ ] 2026-12-14T06:55:21.290Z — approvato — 20261214-0418-10 — Michele Morri @RebeldeRN — 🆕 Presepe vivente di Montegiardino
-- [ ] 2026-12-14T06:55:22.812Z — approvato — 20261214-0418-11 — Michele Morri @RebeldeRN — 🆕 Presepe vivente di Montegiardino
-- [ ] 2026-12-14T06:55:24.523Z — approvato — 20261214-0418-12 — Michele Morri @RebeldeRN — 🆕 Presepe vivente di Montegiardino
-- [ ] 2026-12-14T06:55:39.329Z — approvato — 20261214-0418-13 — Michele Morri @RebeldeRN — ✏️ Capodanno in Piazza «Disco 70-80-90-2000» (ora c'è l'orario)
-- [ ] 2026-12-14T06:55:41.173Z — approvato — 20261214-0418-14 — Michele Morri @RebeldeRN — ✏️ Capodanno in Piazza «Disco 70-80-90-2000» (ora c'è l'orario)
-- [ ] 2026-12-14T06:55:42.861Z — approvato — 20261214-0418-15 — Michele Morri @RebeldeRN — ✏️ Capodanno in Piazza «Disco 70-80-90-2000» (ora c'è l'orario)
-- [ ] 2026-12-14T06:55:54.379Z — approvato — 20261214-0418-16 — Michele Morri @RebeldeRN — 🆕 Panpers · Terapia di coppia
-- [ ] 2026-12-14T06:55:55.948Z — approvato — 20261214-0418-17 — Michele Morri @RebeldeRN — 🆕 Panpers · Terapia di coppia
+- [x] 2026-12-14T06:54:40.528Z — approvato — 20261214-0418-01 — Michele Morri @RebeldeRN — 🆕 Nata Diva · mostra su Renata Tebaldi
+- [x] 2026-12-14T06:54:42.514Z — approvato — 20261214-0418-02 — Michele Morri @RebeldeRN — 🆕 Nata Diva · mostra su Renata Tebaldi
+- [x] 2026-12-14T06:54:44.231Z — approvato — 20261214-0418-03 — Michele Morri @RebeldeRN — 🆕 Nata Diva · mostra su Renata Tebaldi
+- [x] 2026-12-14T06:54:54.561Z — approvato — 20261214-0418-04 — Michele Morri @RebeldeRN — 🆕 La grande arte al cinema · L'ultimo Tiziano
+- [x] 2026-12-14T06:54:56.397Z — approvato — 20261214-0418-05 — Michele Morri @RebeldeRN — 🆕 La grande arte al cinema · L'ultimo Tiziano
+- [x] 2026-12-14T06:54:58.156Z — approvato — 20261214-0418-06 — Michele Morri @RebeldeRN — 🆕 La grande arte al cinema · L'ultimo Tiziano
+- [x] 2026-12-14T06:55:05.359Z — approvato — 20261214-0418-07 — Michele Morri @RebeldeRN — 🆕 IMS · Concerto di Natale «Once Upon a Time… Christmas»
+- [x] 2026-12-14T06:55:06.903Z — approvato — 20261214-0418-08 — Michele Morri @RebeldeRN — 🆕 IMS · Concerto di Natale «Once Upon a Time… Christmas»
+- [x] 2026-12-14T06:55:08.670Z — approvato — 20261214-0418-09 — Michele Morri @RebeldeRN — 🆕 IMS · Concerto di Natale «Once Upon a Time… Christmas»
+- [x] 2026-12-14T06:55:21.290Z — approvato — 20261214-0418-10 — Michele Morri @RebeldeRN — 🆕 Presepe vivente di Montegiardino
+- [x] 2026-12-14T06:55:22.812Z — approvato — 20261214-0418-11 — Michele Morri @RebeldeRN — 🆕 Presepe vivente di Montegiardino
+- [x] 2026-12-14T06:55:24.523Z — approvato — 20261214-0418-12 — Michele Morri @RebeldeRN — 🆕 Presepe vivente di Montegiardino
+- [x] 2026-12-14T06:55:39.329Z — approvato — 20261214-0418-13 — Michele Morri @RebeldeRN — ✏️ Capodanno in Piazza «Disco 70-80-90-2000» (ora c'è l'orario)
+- [x] 2026-12-14T06:55:41.173Z — approvato — 20261214-0418-14 — Michele Morri @RebeldeRN — ✏️ Capodanno in Piazza «Disco 70-80-90-2000» (ora c'è l'orario)
+- [x] 2026-12-14T06:55:42.861Z — approvato — 20261214-0418-15 — Michele Morri @RebeldeRN — ✏️ Capodanno in Piazza «Disco 70-80-90-2000» (ora c'è l'orario)
+- [x] 2026-12-14T06:55:54.379Z — approvato — 20261214-0418-16 — Michele Morri @RebeldeRN — 🆕 Panpers · Terapia di coppia
+- [x] 2026-12-14T06:55:55.948Z — approvato — 20261214-0418-17 — Michele Morri @RebeldeRN — 🆕 Panpers · Terapia di coppia
