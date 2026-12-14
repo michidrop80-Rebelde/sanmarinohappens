@@ -291,3 +291,4 @@ Formato: `- [ ] <ISO> — <esito> — <id> — <mittente> — <riferimento>`
 - [ ] 2026-12-14T06:54:54.561Z — approvato — 20261214-0418-04 — Michele Morri @RebeldeRN — 🆕 La grande arte al cinema · L'ultimo Tiziano
 - [ ] 2026-12-14T06:54:56.397Z — approvato — 20261214-0418-05 — Michele Morri @RebeldeRN — 🆕 La grande arte al cinema · L'ultimo Tiziano
 - [ ] 2026-12-14T06:54:58.156Z — approvato — 20261214-0418-06 — Michele Morri @RebeldeRN — 🆕 La grande arte al cinema · L'ultimo Tiziano
+- [ ] 2026-12-14T06:55:05.359Z — approvato — 20261214-0418-07 — Michele Morri @RebeldeRN — 🆕 IMS · Concerto di Natale «Once Upon a Time… Christmas»
