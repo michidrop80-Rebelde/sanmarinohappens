@@ -299,3 +299,4 @@ Formato: `- [ ] <ISO> — <esito> — <id> — <mittente> — <riferimento>`
 - [ ] 2026-12-14T06:55:24.523Z — approvato — 20261214-0418-12 — Michele Morri @RebeldeRN — 🆕 Presepe vivente di Montegiardino
 - [ ] 2026-12-14T06:55:39.329Z — approvato — 20261214-0418-13 — Michele Morri @RebeldeRN — ✏️ Capodanno in Piazza «Disco 70-80-90-2000» (ora c'è l'orario)
 - [ ] 2026-12-14T06:55:41.173Z — approvato — 20261214-0418-14 — Michele Morri @RebeldeRN — ✏️ Capodanno in Piazza «Disco 70-80-90-2000» (ora c'è l'orario)
+- [ ] 2026-12-14T06:55:42.861Z — approvato — 20261214-0418-15 — Michele Morri @RebeldeRN — ✏️ Capodanno in Piazza «Disco 70-80-90-2000» (ora c'è l'orario)
