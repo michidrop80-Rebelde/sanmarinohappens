@@ -290,3 +290,4 @@ Formato: `- [ ] <ISO> — <esito> — <id> — <mittente> — <riferimento>`
 - [ ] 2026-12-14T06:54:44.231Z — approvato — 20261214-0418-03 — Michele Morri @RebeldeRN — 🆕 Nata Diva · mostra su Renata Tebaldi
 - [ ] 2026-12-14T06:54:54.561Z — approvato — 20261214-0418-04 — Michele Morri @RebeldeRN — 🆕 La grande arte al cinema · L'ultimo Tiziano
 - [ ] 2026-12-14T06:54:56.397Z — approvato — 20261214-0418-05 — Michele Morri @RebeldeRN — 🆕 La grande arte al cinema · L'ultimo Tiziano
+- [ ] 2026-12-14T06:54:58.156Z — approvato — 20261214-0418-06 — Michele Morri @RebeldeRN — 🆕 La grande arte al cinema · L'ultimo Tiziano
