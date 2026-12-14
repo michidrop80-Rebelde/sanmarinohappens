@@ -294,3 +294,4 @@ Formato: `- [ ] <ISO> — <esito> — <id> — <mittente> — <riferimento>`
 - [ ] 2026-12-14T06:55:05.359Z — approvato — 20261214-0418-07 — Michele Morri @RebeldeRN — 🆕 IMS · Concerto di Natale «Once Upon a Time… Christmas»
 - [ ] 2026-12-14T06:55:06.903Z — approvato — 20261214-0418-08 — Michele Morri @RebeldeRN — 🆕 IMS · Concerto di Natale «Once Upon a Time… Christmas»
 - [ ] 2026-12-14T06:55:08.670Z — approvato — 20261214-0418-09 — Michele Morri @RebeldeRN — 🆕 IMS · Concerto di Natale «Once Upon a Time… Christmas»
+- [ ] 2026-12-14T06:55:21.290Z — approvato — 20261214-0418-10 — Michele Morri @RebeldeRN — 🆕 Presepe vivente di Montegiardino
