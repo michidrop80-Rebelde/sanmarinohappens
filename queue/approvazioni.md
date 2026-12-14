@@ -287,3 +287,4 @@ Formato: `- [ ] <ISO> — <esito> — <id> — <mittente> — <riferimento>`
 - [x] 2026-12-01T07:04:52.406Z — approvato — 20261130-2202-M192 — Michele Morri @RebeldeRN — 🗑 Yoga «Ottobre Rosa»
 - [ ] 2026-12-14T06:54:40.528Z — approvato — 20261214-0418-01 — Michele Morri @RebeldeRN — 🆕 Nata Diva · mostra su Renata Tebaldi
 - [ ] 2026-12-14T06:54:42.514Z — approvato — 20261214-0418-02 — Michele Morri @RebeldeRN — 🆕 Nata Diva · mostra su Renata Tebaldi
+- [ ] 2026-12-14T06:54:44.231Z — approvato — 20261214-0418-03 — Michele Morri @RebeldeRN — 🆕 Nata Diva · mostra su Renata Tebaldi
