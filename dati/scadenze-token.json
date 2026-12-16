@@ -11,7 +11,7 @@
     },
     {
       "nome": "INSTAGRAM_TOKEN",
-      "scade": "2027-02-09",
+      "scade": "2027-02-14",
       "dove": "Segreti Actions del repo sanmarinohappens",
       "rigenera_con": "developers.facebook.com/apps/928486803611116 -> menu a sinistra 'Configurazione dell'API con login di Instagram' (NON 'API setup with Unified login') -> 'Genera token' accanto a sanmarinohappens; Claude lo mette nel segreto con gh secret set",
       "se_scade": "Instagram smette di pubblicare (Session has expired), Facebook continua; il freno IG si arma e il giorno resta scoperto",
