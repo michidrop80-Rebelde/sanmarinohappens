@@ -1,0 +1,26 @@
+{
+ "tipo": "storia",
+ "data_pubblicazione": "2026-12-20",
+ "ora_pubblicazione": "07:00",
+ "titolo_evento": "Storie del 20 dicembre",
+ "immagini": [
+  "20261220_Storia_1.png",
+  "20261220_Storia_2.png",
+  "20261220_Storia_3.png"
+ ],
+ "user_tags": {
+  "20261220_Storia_2.png": [
+   {
+    "username": "fsgc_official",
+    "x": 0.35,
+    "y": 0.82
+   },
+   {
+    "username": "giuntadicastello.domagnano",
+    "x": 0.65,
+    "y": 0.82
+   }
+  ]
+ },
+ "nota": "Catena 19/12/2026, Step 2-bis: 5 eventi il 20/12 → 2 storie doppie (mazzo doppio pag. 13-14) + 1 singola (mazzo singolo pag. 12), in ordine d'orario, CTA di chiusura sull'ultima. (1) Podistica di Natale r.202 09:30 + Natale delle Meraviglie r.166 10:30; (2) Campionato 14ª giornata r.222 15:00 (FSGC ricontrollata 19/12) + Natale a Domagnano r.273 15:30; (3) Memorial Riccardo Salvatori r.201, ora non indicata dalla fonte (visitsanmarino ricontrollata 19/12) → campo ora tolto. Esclusi: mostre (nessuna data specifica), corsi r.177. Copie Canva DAHeLIaubvQ (doppie), DAHeLGAir6U (singola). Tag storia 2 a y 0.82 (layout doppio: la descrizione del 2° blocco arriva a ~0.80)."
+}
