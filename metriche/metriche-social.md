@@ -5,12 +5,11 @@
 ⚠️ Regola del progetto: **mai inventare numeri**. Dove il dato manca → `n.d.`
 
 ## Stato token
-- **Token Instagram**: rilasciato il 2026-12-12, scadenza stimata **2027-02-10** (~58 giorni). Alla scadenza si ferma sia la raccolta metriche sia la pubblicazione.
+- **Token Instagram**: rilasciato il 2026-12-16, scadenza stimata **2027-02-14** (~55 giorni). Alla scadenza si ferma sia la raccolta metriche sia la pubblicazione.
 
 ## Andamento settimanale (ultime 12 letture)
 | Lettura | Follower | Cresc. sett. | Post | Reach 28g | Visite prof. 28g | Interazioni 28g |
 |---------|----------|--------------|------|-----------|------------------|-----------------|
-| 2026-09-28 | 10 | (=) | 82 | 4 | 0 | 1 |
 | 2026-10-05 | 10 | (=) | 90 | 3 | 0 | 0 |
 | 2026-10-12 | 11 | (+1) | 98 | 5 | 0 | 0 |
 | 2026-10-19 | 11 | (=) | 103 | 10 | 0 | 0 |
@@ -22,6 +21,7 @@
 | 2026-11-30 | 15 | (+2) | 156 | 7 | 1 | 0 |
 | 2026-12-07 | 15 | (=) | 174 | 7 | 0 | 0 |
 | 2026-12-14 | 15 | (=) | 188 | 5 | 0 | 0 |
+| 2026-12-21 | 15 | (=) | 200 | 4 | 1 | 0 |
 
 ## Riepilogo mensile (fotografia di fine mese)
 | Mese | Follower fine mese | Crescita mese | Reach 28g | Interazioni 28g |
@@ -31,7 +31,7 @@
 | Settembre 2026 | 10 | +1 | 4 | 1 |
 | Ottobre 2026 | 11 | +1 | 10 | 1 |
 | Novembre 2026 | 15 | +4 | 7 | 0 |
-| Dicembre 2026 | 15 | +0 | 5 | 0 |
+| Dicembre 2026 | 15 | +0 | 4 | 0 |
 
 Legenda: *Reach 28g* = account unici raggiunti negli ultimi 28 giorni (finestra mobile) · *Interazioni* = like + commenti + salvataggi + condivisioni · *Cresc. sett.* = follower guadagnati/persi dalla lettura precedente.
 
