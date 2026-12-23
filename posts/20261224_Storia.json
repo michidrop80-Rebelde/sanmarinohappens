@@ -1,0 +1,27 @@
+{
+ "tipo": "storia",
+ "data_pubblicazione": "2026-12-24",
+ "ora_pubblicazione": "07:00",
+ "titolo_evento": "Storie del 24 dicembre",
+ "immagini": [
+  "20261224_Storia_1.png",
+  "20261224_Storia_2.png"
+ ],
+ "user_tags": {
+  "20261224_Storia_1.png": [
+   {
+    "username": "visitsanmarino",
+    "x": 0.5,
+    "y": 0.78
+   }
+  ],
+  "20261224_Storia_2.png": [
+   {
+    "username": "giuntadicastello.domagnano",
+    "x": 0.5,
+    "y": 0.78
+   }
+  ]
+ },
+ "nota": "Catena 23/12/2026, Step 2-bis: (1) Natale delle Meraviglie r.166, 10:30; (2) Babbo Natale a Torraccia r.273, 14:30. Escluse le mostre (nessuna data specifica) e i corsi r.177. Mazzo singolo pag. 4-5, copia DAHekZian5A."
+}
