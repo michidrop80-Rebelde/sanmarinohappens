@@ -1,0 +1,33 @@
+{
+ "tipo": "storia",
+ "data_pubblicazione": "2026-12-26",
+ "ora_pubblicazione": "07:00",
+ "titolo_evento": "Storie del 26 dicembre",
+ "immagini": [
+  "20261226_Storia_1.png",
+  "20261226_Storia_2.png",
+  "20261226_Storia_3.png"
+ ],
+ "user_tags": {
+  "20261226_Storia_1.png": [
+   {
+    "username": "visitsanmarino",
+    "x": 0.35,
+    "y": 0.82
+   },
+   {
+    "username": "giuntadicastello.domagnano",
+    "x": 0.65,
+    "y": 0.82
+   }
+  ],
+  "20261226_Storia_3.png": [
+   {
+    "username": "sanmarinoteatro",
+    "x": 0.5,
+    "y": 0.82
+   }
+  ]
+ },
+ "nota": "Catena 25/12/2026, Step 2-bis: 6 eventi, 3 doppie (mazzo doppio pag. 1-3). (1) Natale delle Meraviglie r.166 + Tombola di Santo Stefano r.273; (2) Concerto r.223 + Presepe r.277; (3) Snowborg r.253 + Gospel r.224 (esaurito, diretta RTV 21:30). Escluse mostre e corsi. Copia DAHeuOquKJM."
+}
