@@ -309,3 +309,4 @@ Formato: `- [ ] <ISO> — <esito> — <id> — <mittente> — <riferimento>`
 - [ ] 2026-12-28T09:35:34.245Z — approvato — 20261221-1211-05 — Michele Morri @RebeldeRN — 🆕 Tombola di Natale ad Acquaviva
 - [ ] 2026-12-28T09:35:35.989Z — approvato — 20261221-1211-06 — Michele Morri @RebeldeRN — 🆕 Tombola di Natale ad Acquaviva
 - [ ] 2026-12-28T09:35:38.202Z — approvato — 20261221-1211-07 — Michele Morri @RebeldeRN — 🆕 Fight Clubbing 46ª (data nuova: prima era il 19/12)
+- [ ] 2026-12-28T09:35:39.857Z — approvato — 20261221-1211-08 — Michele Morri @RebeldeRN — 🆕 Fight Clubbing 46ª (data nuova: prima era il 19/12)
