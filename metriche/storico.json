@@ -284,6 +284,17 @@
       "profile_views_28g": 1,
       "accounts_engaged_28g": 0,
       "total_interactions_28g": 0
+    },
+    {
+      "data_lettura": "2026-12-28",
+      "follower": 15,
+      "follower_delta": 0,
+      "seguiti": 23,
+      "post_totali": 207,
+      "reach_28g": 7,
+      "profile_views_28g": 0,
+      "accounts_engaged_28g": 0,
+      "total_interactions_28g": 0
     }
   ]
 }
