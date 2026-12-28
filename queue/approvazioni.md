@@ -307,3 +307,4 @@ Formato: `- [ ] <ISO> — <esito> — <id> — <mittente> — <riferimento>`
 - [ ] 2026-12-28T09:35:30.999Z — approvato — 20261221-1211-03 — Michele Morri @RebeldeRN — 🆕 Il Mercatino dei Giocattoli (è domani: serve il ✅ entro le 18:30)
 - [ ] 2026-12-28T09:35:32.551Z — approvato — 20261221-1211-04 — Michele Morri @RebeldeRN — 🆕 Tombola di Natale ad Acquaviva
 - [ ] 2026-12-28T09:35:34.245Z — approvato — 20261221-1211-05 — Michele Morri @RebeldeRN — 🆕 Tombola di Natale ad Acquaviva
+- [ ] 2026-12-28T09:35:35.989Z — approvato — 20261221-1211-06 — Michele Morri @RebeldeRN — 🆕 Tombola di Natale ad Acquaviva
