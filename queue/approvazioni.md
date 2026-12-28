@@ -313,3 +313,4 @@ Formato: `- [ ] <ISO> — <esito> — <id> — <mittente> — <riferimento>`
 - [ ] 2026-12-28T09:35:41.640Z — approvato — 20261221-1211-09 — Michele Morri @RebeldeRN — 🆕 Fight Clubbing 46ª (data nuova: prima era il 19/12)
 - [ ] 2026-12-28T09:35:47.421Z — approvato — 20261221-1211-10 — Michele Morri @RebeldeRN — 🆕 Campionato sammarinese, 18ª giornata
 - [ ] 2026-12-28T09:35:49.019Z — approvato — 20261221-1211-11 — Michele Morri @RebeldeRN — 🆕 Campionato sammarinese, 18ª giornata
+- [ ] 2026-12-28T09:35:50.598Z — approvato — 20261221-1211-12 — Michele Morri @RebeldeRN — 🆕 Campionato sammarinese, 18ª giornata
