@@ -1,0 +1,20 @@
+{
+ "tipo": "storia",
+ "data_pubblicazione": "2026-12-30",
+ "ora_pubblicazione": "07:00",
+ "titolo_evento": "Storie del 30 dicembre",
+ "immagini": [
+  "20261230_Storia_1.png",
+  "20261230_Storia_2.png"
+ ],
+ "user_tags": {
+  "20261230_Storia_1.png": [
+   {
+    "username": "visitsanmarino",
+    "x": 0.5,
+    "y": 0.8
+   }
+  ]
+ },
+ "nota": "Catena 28/12/2026: (1) Natale delle Meraviglie r.166, 10:30; (2) Victor Patrascan r.254, 20:00. Fonti riaperte 28/12. Mazzo singolo pag. 12-13, copia DAHfCT7d4XE."
+}

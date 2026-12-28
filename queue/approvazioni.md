@@ -302,21 +302,21 @@ Formato: `- [ ] <ISO> — <esito> — <id> — <mittente> — <riferimento>`
 - [x] 2026-12-14T06:55:42.861Z — approvato — 20261214-0418-15 — Michele Morri @RebeldeRN — ✏️ Capodanno in Piazza «Disco 70-80-90-2000» (ora c'è l'orario)
 - [x] 2026-12-14T06:55:54.379Z — approvato — 20261214-0418-16 — Michele Morri @RebeldeRN — 🆕 Panpers · Terapia di coppia
 - [x] 2026-12-14T06:55:55.948Z — approvato — 20261214-0418-17 — Michele Morri @RebeldeRN — 🆕 Panpers · Terapia di coppia
-- [ ] 2026-12-28T09:35:27.750Z — approvato — 20261221-1211-01 — Michele Morri @RebeldeRN — 🆕 Il Mercatino dei Giocattoli (è domani: serve il ✅ entro le 18:30)
-- [ ] 2026-12-28T09:35:29.571Z — approvato — 20261221-1211-02 — Michele Morri @RebeldeRN — 🆕 Il Mercatino dei Giocattoli (è domani: serve il ✅ entro le 18:30)
-- [ ] 2026-12-28T09:35:30.999Z — approvato — 20261221-1211-03 — Michele Morri @RebeldeRN — 🆕 Il Mercatino dei Giocattoli (è domani: serve il ✅ entro le 18:30)
-- [ ] 2026-12-28T09:35:32.551Z — approvato — 20261221-1211-04 — Michele Morri @RebeldeRN — 🆕 Tombola di Natale ad Acquaviva
-- [ ] 2026-12-28T09:35:34.245Z — approvato — 20261221-1211-05 — Michele Morri @RebeldeRN — 🆕 Tombola di Natale ad Acquaviva
-- [ ] 2026-12-28T09:35:35.989Z — approvato — 20261221-1211-06 — Michele Morri @RebeldeRN — 🆕 Tombola di Natale ad Acquaviva
-- [ ] 2026-12-28T09:35:38.202Z — approvato — 20261221-1211-07 — Michele Morri @RebeldeRN — 🆕 Fight Clubbing 46ª (data nuova: prima era il 19/12)
-- [ ] 2026-12-28T09:35:39.857Z — approvato — 20261221-1211-08 — Michele Morri @RebeldeRN — 🆕 Fight Clubbing 46ª (data nuova: prima era il 19/12)
-- [ ] 2026-12-28T09:35:41.640Z — approvato — 20261221-1211-09 — Michele Morri @RebeldeRN — 🆕 Fight Clubbing 46ª (data nuova: prima era il 19/12)
-- [ ] 2026-12-28T09:35:47.421Z — approvato — 20261221-1211-10 — Michele Morri @RebeldeRN — 🆕 Campionato sammarinese, 18ª giornata
-- [ ] 2026-12-28T09:35:49.019Z — approvato — 20261221-1211-11 — Michele Morri @RebeldeRN — 🆕 Campionato sammarinese, 18ª giornata
-- [ ] 2026-12-28T09:35:50.598Z — approvato — 20261221-1211-12 — Michele Morri @RebeldeRN — 🆕 Campionato sammarinese, 18ª giornata
-- [ ] 2026-12-28T13:18:16.601Z — approvato — 20261228-1230-01 — Michele Morri @RebeldeRN — 🆕 Basket: Pallacanestro Titano vs Virtus Medicina
-- [ ] 2026-12-28T13:18:18.471Z — approvato — 20261228-1230-02 — Michele Morri @RebeldeRN — 🆕 Basket: Pallacanestro Titano vs Virtus Medicina
-- [ ] 2026-12-28T13:18:20.091Z — approvato — 20261228-1230-03 — Michele Morri @RebeldeRN — 🆕 Basket: Pallacanestro Titano vs Virtus Medicina
-- [ ] 2026-12-28T13:18:21.895Z — approvato — 20261228-1230-04 — Michele Morri @RebeldeRN — 🆕 Basket: Pallacanestro Titano vs Angels Santarcangelo
-- [ ] 2026-12-28T13:18:24.477Z — approvato — 20261228-1230-05 — Michele Morri @RebeldeRN — 🆕 Basket: Pallacanestro Titano vs Angels Santarcangelo
-- [ ] 2026-12-28T13:18:27.585Z — approvato — 20261228-1230-D1 — Michele Morri @RebeldeRN — 🆕 Basket: Pallacanestro Titano vs Angels Santarcangelo
+- [x] 2026-12-28T09:35:27.750Z — approvato — 20261221-1211-01 — Michele Morri @RebeldeRN — 🆕 Il Mercatino dei Giocattoli (è domani: serve il ✅ entro le 18:30)
+- [x] 2026-12-28T09:35:29.571Z — approvato — 20261221-1211-02 — Michele Morri @RebeldeRN — 🆕 Il Mercatino dei Giocattoli (è domani: serve il ✅ entro le 18:30)
+- [x] 2026-12-28T09:35:30.999Z — approvato — 20261221-1211-03 — Michele Morri @RebeldeRN — 🆕 Il Mercatino dei Giocattoli (è domani: serve il ✅ entro le 18:30)
+- [x] 2026-12-28T09:35:32.551Z — approvato — 20261221-1211-04 — Michele Morri @RebeldeRN — 🆕 Tombola di Natale ad Acquaviva
+- [x] 2026-12-28T09:35:34.245Z — approvato — 20261221-1211-05 — Michele Morri @RebeldeRN — 🆕 Tombola di Natale ad Acquaviva
+- [x] 2026-12-28T09:35:35.989Z — approvato — 20261221-1211-06 — Michele Morri @RebeldeRN — 🆕 Tombola di Natale ad Acquaviva
+- [x] 2026-12-28T09:35:38.202Z — approvato — 20261221-1211-07 — Michele Morri @RebeldeRN — 🆕 Fight Clubbing 46ª (data nuova: prima era il 19/12)
+- [x] 2026-12-28T09:35:39.857Z — approvato — 20261221-1211-08 — Michele Morri @RebeldeRN — 🆕 Fight Clubbing 46ª (data nuova: prima era il 19/12)
+- [x] 2026-12-28T09:35:41.640Z — approvato — 20261221-1211-09 — Michele Morri @RebeldeRN — 🆕 Fight Clubbing 46ª (data nuova: prima era il 19/12)
+- [x] 2026-12-28T09:35:47.421Z — approvato — 20261221-1211-10 — Michele Morri @RebeldeRN — 🆕 Campionato sammarinese, 18ª giornata
+- [x] 2026-12-28T09:35:49.019Z — approvato — 20261221-1211-11 — Michele Morri @RebeldeRN — 🆕 Campionato sammarinese, 18ª giornata
+- [x] 2026-12-28T09:35:50.598Z — approvato — 20261221-1211-12 — Michele Morri @RebeldeRN — 🆕 Campionato sammarinese, 18ª giornata
+- [x] 2026-12-28T13:18:16.601Z — approvato — 20261228-1230-01 — Michele Morri @RebeldeRN — 🆕 Basket: Pallacanestro Titano vs Virtus Medicina
+- [x] 2026-12-28T13:18:18.471Z — approvato — 20261228-1230-02 — Michele Morri @RebeldeRN — 🆕 Basket: Pallacanestro Titano vs Virtus Medicina
+- [x] 2026-12-28T13:18:20.091Z — approvato — 20261228-1230-03 — Michele Morri @RebeldeRN — 🆕 Basket: Pallacanestro Titano vs Virtus Medicina
+- [x] 2026-12-28T13:18:21.895Z — approvato — 20261228-1230-04 — Michele Morri @RebeldeRN — 🆕 Basket: Pallacanestro Titano vs Angels Santarcangelo
+- [x] 2026-12-28T13:18:24.477Z — approvato — 20261228-1230-05 — Michele Morri @RebeldeRN — 🆕 Basket: Pallacanestro Titano vs Angels Santarcangelo
+- [x] 2026-12-28T13:18:27.585Z — approvato — 20261228-1230-D1 — Michele Morri @RebeldeRN — 🆕 Basket: Pallacanestro Titano vs Angels Santarcangelo
