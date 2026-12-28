@@ -317,3 +317,4 @@ Formato: `- [ ] <ISO> — <esito> — <id> — <mittente> — <riferimento>`
 - [ ] 2026-12-28T13:18:16.601Z — approvato — 20261228-1230-01 — Michele Morri @RebeldeRN — 🆕 Basket: Pallacanestro Titano vs Virtus Medicina
 - [ ] 2026-12-28T13:18:18.471Z — approvato — 20261228-1230-02 — Michele Morri @RebeldeRN — 🆕 Basket: Pallacanestro Titano vs Virtus Medicina
 - [ ] 2026-12-28T13:18:20.091Z — approvato — 20261228-1230-03 — Michele Morri @RebeldeRN — 🆕 Basket: Pallacanestro Titano vs Virtus Medicina
+- [ ] 2026-12-28T13:18:21.895Z — approvato — 20261228-1230-04 — Michele Morri @RebeldeRN — 🆕 Basket: Pallacanestro Titano vs Angels Santarcangelo
