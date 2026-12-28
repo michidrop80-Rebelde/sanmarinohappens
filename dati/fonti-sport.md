@@ -66,6 +66,7 @@ Le vincenti del campionato/coppa vanno in Champions/Conference League. Partite i
 ## 🏀 BASKET
 - Club: **Pallacanestro Titano San Marino** — **Serie C italiana**, gioca al Multieventi Sport Domus (Serravalle)
 - Sito ufficiale: ⚠️ http://www.pallacanestrotitano.com/ — errore certificato SSL scaduto ("certificate has expired") confermato 10/08/2026, WebFetch non riesce a leggerlo.
+- ✅ [28/12/2026] Sito di nuovo leggibile: https://www.pallacanestrotitano.com/calendario-serie-c-silver/ (date, ore, sedi, casa/trasferta)
 - Facebook: ✅ https://www.facebook.com/pallacanestro.titano/
 - Calendario: ✅ basketmarche.it · sanmarinortv.sm/sport/basket-c18
 

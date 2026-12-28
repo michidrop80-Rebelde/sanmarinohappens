@@ -111,6 +111,9 @@ Elenco ufficiale di tutte le giunte: https://www.interni.sm/pub2/InterniSM/Giunt
 - [ricerca 12/10/2026] **Associazione Santa Mustiola** — organizza la Festa della Castagna (24-25/10/2026). Pagina Facebook: https://www.facebook.com/profile.php?id=100086423378694
 - [ricerca 12/10/2026] **Istituto per la Sicurezza Sociale** (Marlù, Aos, Asdos) — organizza la mostra "Anima e Corpo" per Ottobre Rosa (07/10–15/11/2026, Palazzo SUMS).
 
+- [ricerca 28/12/2026] **Auditorium Little Tony** — https://www.auditoriumlittletony.org/spettacoli — fonte diretta per la rassegna Teatro Vivo (Serravalle), con date, ore e prenotazioni.
+- [ricerca 28/12/2026] Nota: visitsanmarino.com non ha risposto (timeout); giornalesm.com 403.
+
 ## Da completare (prossima mappatura)
 - [ ] Pagine FB/Instagram delle 3 giunte mancanti (Fiorentino, Faetano, Montegiardino)
 - [ ] Pagine social delle singole federazioni sportive più attive
