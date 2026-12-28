@@ -303,3 +303,4 @@ Formato: `- [ ] <ISO> — <esito> — <id> — <mittente> — <riferimento>`
 - [x] 2026-12-14T06:55:54.379Z — approvato — 20261214-0418-16 — Michele Morri @RebeldeRN — 🆕 Panpers · Terapia di coppia
 - [x] 2026-12-14T06:55:55.948Z — approvato — 20261214-0418-17 — Michele Morri @RebeldeRN — 🆕 Panpers · Terapia di coppia
 - [ ] 2026-12-28T09:35:27.750Z — approvato — 20261221-1211-01 — Michele Morri @RebeldeRN — 🆕 Il Mercatino dei Giocattoli (è domani: serve il ✅ entro le 18:30)
+- [ ] 2026-12-28T09:35:29.571Z — approvato — 20261221-1211-02 — Michele Morri @RebeldeRN — 🆕 Il Mercatino dei Giocattoli (è domani: serve il ✅ entro le 18:30)
