@@ -1,0 +1,29 @@
+{
+ "tipo": "storia",
+ "data_pubblicazione": "2026-12-31",
+ "ora_pubblicazione": "07:00",
+ "titolo_evento": "Storie del 31 dicembre",
+ "immagini": [
+  "20261231_Storia_1.png",
+  "20261231_Storia_2.png",
+  "20261231_Storia_3.png",
+  "20261231_Storia_4.png"
+ ],
+ "user_tags": {
+  "20261231_Storia_1.png": [
+   {
+    "username": "visitsanmarino",
+    "x": 0.5,
+    "y": 0.78
+   }
+  ],
+  "20261231_Storia_4.png": [
+   {
+    "username": "sanmarinobeerfest",
+    "x": 0.5,
+    "y": 0.78
+   }
+  ]
+ },
+ "nota": "Catena 29/12/2026: (1) Natale delle Meraviglie r.166 10:30; (2) Cenone Seven r.295 20:30; (3) Capodanno Disco r.241 21:30, senza tag; (4) Beer Fest Love Generation 90 r.95 22:00. Mazzo singolo pag. 14, 1, 2, 3; copia DAHfIWPQZng."
+}
