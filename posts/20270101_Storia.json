@@ -1,0 +1,21 @@
+{
+ "tipo": "storia",
+ "data_pubblicazione": "2027-01-01",
+ "ora_pubblicazione": "07:00",
+ "titolo_evento": "Storie del 1 gennaio",
+ "immagini": [
+  "20270101_Storia_1.png",
+  "20270101_Storia_2.png",
+  "20270101_Storia_3.png"
+ ],
+ "user_tags": {
+  "20270101_Storia_1.png": [
+   {
+    "username": "visitsanmarino",
+    "x": 0.5,
+    "y": 0.78
+   }
+  ]
+ },
+ "nota": "Giro anticipato 30/12/2026: (1) Natale delle Meraviglie r.166 14:30; (2) Concerto di Capodanno r.225 17:00; (3) Tombola Faetano r.278 17:00. Mazzo singolo pag. 4-6; copia DAHfNzn7Jn4."
+}
