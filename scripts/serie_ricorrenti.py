@@ -66,6 +66,9 @@ import re
 import subprocess
 import sys
 
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import date_evento  # noqa: E402
+
 REPO = pathlib.Path(__file__).resolve().parent.parent
 MASTER = REPO / "dati" / "calendario" / "master.md"
 GIORNI = ["Lunedì", "Martedì", "Mercoledì", "Giovedì", "Venerdì", "Sabato", "Domenica"]
@@ -96,38 +99,29 @@ def _ritaglia_titolo(testo):
     return testo.strip(" .,;:").strip()[:80]
 
 
-def _date_da_elenco(campo, anno):
+def _date_da_elenco(campo, aggiunta):
     """Caso A: date elencate nel campo data — `21, 22, 23, 28, 29/08`.
 
     I giorni senza mese ereditano il mese dalla prima data completa che segue,
     che è come vengono scritti davvero ("21, 22, 23, 28, 29/08" = tutti agosto).
     """
     pezzi = [p.strip() for p in campo.split(",")]
-    if len(pezzi) < 2:
-        return []
-    date, in_attesa = [], []
-    for p in pezzi:
-        m = re.match(r"^(\d{1,2})/(\d{1,2})(?:/\d{4})?$", p)
-        if m:
-            g, mm = int(m.group(1)), int(m.group(2))
-            for g_attesa in in_attesa:          # i giorni nudi prendono questo mese
-                try:
-                    date.append(datetime.date(anno, mm, g_attesa))
-                except ValueError:
-                    pass
-            in_attesa = []
-            try:
-                date.append(datetime.date(anno, mm, g))
-            except ValueError:
-                pass
-        elif re.match(r"^\d{1,2}$", p):
-            in_attesa.append(int(p))
-        else:
-            return []                            # forma non riconosciuta: meglio niente
-    return sorted(set(date))
+    if len(pezzi) < 2 or not all(re.match(r"^\d{1,2}(/\d{1,2}(/\d{4})?)?$", p) for p in pezzi):
+        return []                                # forma non riconosciuta: meglio niente
+    return sorted({dal for dal, _ in date_evento.leggi_date(campo, aggiunta)})
 
 
-def _date_da_nota(nota, anno):
+def _data_programma(g, mm, tratti, aggiunta):
+    """L'anno di una data scritta nella nota: quello che la fa cadere nel periodo
+    della riga; se cade fuori, il più vicino all'inizio."""
+    if not tratti:
+        return date_evento.data_senza_anno(g, mm, aggiunta)
+    dal, al = tratti[0][0], tratti[-1][1]
+    d = date_evento.prima_da(g, mm, dal)
+    return d if d and d <= al else date_evento.piu_vicina(g, mm, dal)
+
+
+def _date_da_nota(nota, tratti, aggiunta):
     """Caso B: programma dentro la nota. Ritorna [(data, titolo, luogo|None)]."""
     trovate, luogo_corrente = [], None
     for pezzo in SEPARATORI.split(nota):
@@ -151,9 +145,8 @@ def _date_da_nota(nota, anno):
             data_txt, resto = m.group(1), m.group(2)
 
         g, mm = (int(x) for x in data_txt.split("/"))
-        try:
-            d = datetime.date(anno, mm, g)
-        except ValueError:
+        d = _data_programma(g, mm, tratti, aggiunta)
+        if d is None:
             continue
         titolo = _ritaglia_titolo(resto)
         if titolo:
@@ -161,13 +154,14 @@ def _date_da_nota(nota, anno):
     return trovate
 
 
-def occorrenze_serie(anno):
+def occorrenze_serie():
     """Tutte le occorrenze singole delle righe-serie del master.
 
     Serie = riga con almeno 2 date distinte ricavabili. Un evento che dura più
     giorni di fila (sagra, mostra) NON è una serie e non compare qui.
     """
     fuori = []
+    aggiunta = date_evento.NASCITA_REGISTRO
     if not MASTER.exists():
         return fuori
 
@@ -177,6 +171,7 @@ def occorrenze_serie(anno):
         c = [x.strip() for x in linea.strip().strip("|").split("|")]
         if len(c) < 7 or c[0].lower() in ("id", "colonna") or set(c[0]) <= set("-: "):
             continue
+        aggiunta = date_evento.aggiunta_riga(c, aggiunta)
         if "concluso" in c[5].lower():
             continue
 
@@ -184,10 +179,11 @@ def occorrenze_serie(anno):
         nota = c[9] if len(c) > 9 else ""
 
         # A) elenco nel campo data -> ogni data è un appuntamento, stesso titolo
-        appuntamenti = [(d, titolo, None) for d in _date_da_elenco(campo_data, anno)]
+        appuntamenti = [(d, titolo, None) for d in _date_da_elenco(campo_data, aggiunta)]
         # B) programma nella nota -> ogni data ha il suo titolo
         if len(appuntamenti) < 2:
-            appuntamenti = _date_da_nota(nota, anno)
+            appuntamenti = _date_da_nota(
+                nota, date_evento.leggi_date(campo_data, aggiunta), aggiunta)
 
         if len({d for d, _, _ in appuntamenti}) < 2:
             continue                              # non è una serie
@@ -225,7 +221,7 @@ def main():
     giorni = int(sys.argv[1]) if len(sys.argv) > 1 else 14
     oggi = datetime.date.fromisoformat(sys.argv[2]) if len(sys.argv) > 2 else datetime.date.today()
 
-    occ = occorrenze_serie(oggi.year)
+    occ = occorrenze_serie()
     buste = _coda_dal_remoto()
     fine = oggi + datetime.timedelta(days=giorni)
 

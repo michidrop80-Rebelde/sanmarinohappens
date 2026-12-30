@@ -66,6 +66,7 @@ GIORNI = ["Lunedì", "Martedì", "Mercoledì", "Giovedì", "Venerdì", "Sabato",
 # catena non le ripescava mai: il 18/08/2026 la pagina non pubblicò niente pur
 # avendo una proiezione vera quella sera. Qui si espandono nelle loro date.
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import date_evento  # noqa: E402
 import serie_ricorrenti  # noqa: E402
 
 GIORNO_SETTIMANALE = 6  # Domenica: esce il settimanale della settimana dopo
@@ -115,43 +116,13 @@ def coda_dal_remoto():
 # ---------------------------------------------------------------------------
 # Il registro master: dove stanno gli eventi veri
 # ---------------------------------------------------------------------------
-def _date_del_campo(campo, anno):
-    """Tutte le date che il campo 'data' del master può contenere.
+def eventi_master():
+    """Righe del registro master, con date interpretate. Solo lettura.
 
-    Il master scrive le date in più modi: '21/08', '21-23/08', '26/07-23/08',
-    '21, 22, 23, 28, 29/08'. Qui si estrae l'intervallo coperto (prima e ultima
-    data), che basta per sapere se una riga tocca un certo giorno.
-    """
-    campo = campo.replace("–", "-").replace("—", "-")
-    trovate = []
-    intervallo = r"(\d{1,2})(?:/(\d{1,2}))?\s*-\s*(\d{1,2})/(\d{1,2})"
-    for g1, m1, g2, m2 in re.findall(intervallo, campo):
-        mm1 = int(m1) if m1 else int(m2)
-        try:
-            dal = datetime.date(anno, mm1, int(g1))
-            al = datetime.date(anno, int(m2), int(g2))
-        except ValueError:
-            continue
-        # Un intervallo che scavalca l'anno ('28/11-06/01') finisce l'anno dopo.
-        # Letto tutto nello stesso anno diventava 06/01-28/11: la riga toccava
-        # ogni giorno dell'anno e la guardia la proponeva a ottobre (11/10/2026).
-        if al < dal:
-            al = datetime.date(anno + 1, int(m2), int(g2))
-        trovate += [dal, al]
-    # Le date sciolte si cercano fuori dagli intervalli già letti, altrimenti
-    # il '06/01' di '28/11-06/01' rientrerebbe qui con l'anno sbagliato.
-    campo = re.sub(intervallo, " ", campo)
-    for g, mm in re.findall(r"(\d{1,2})/(\d{1,2})(?!/)", campo):
-        try:
-            trovate.append(datetime.date(anno, int(mm), int(g)))
-        except ValueError:
-            pass
-    return (min(trovate), max(trovate)) if trovate else None
-
-
-def eventi_master(anno):
-    """Righe del registro master, con date interpretate. Solo lettura."""
+    L'anno di ogni data lo decide `date_evento`, non la data di oggi: così a cavallo
+    del 31/12 si vedono sia gli eventi di dicembre sia quelli di gennaio."""
     righe = []
+    aggiunta = date_evento.NASCITA_REGISTRO
     if not MASTER.exists():
         return righe
     for n, linea in enumerate(MASTER.read_text(encoding="utf-8").splitlines(), 1):
@@ -160,21 +131,26 @@ def eventi_master(anno):
         c = [x.strip() for x in linea.strip().strip("|").split("|")]
         if len(c) < 7 or c[0].lower() in ("id", "colonna") or set(c[0]) <= set("-: "):
             continue
-        r = _date_del_campo(c[1], anno)
-        if not r:
+        aggiunta = date_evento.aggiunta_riga(c, aggiunta)
+        tratti = date_evento.leggi_date(c[1], aggiunta)
+        if not tratti:
             continue
         righe.append({
             "id": c[0], "data": c[1], "titolo": c[2], "luogo": c[4],
             "stato_evento": c[5].lower(), "stato_post": c[6].lower(),
-            "dal": r[0], "al": r[1], "riga_file": n,
+            "dal": min(t[0] for t in tratti), "al": max(t[1] for t in tratti),
+            "tratti": tratti, "riga_file": n,
         })
     return righe
 
 
 def eventi_del_giorno(righe, d):
-    """Righe del master che toccano il giorno `d` e non sono già concluse."""
+    """Righe del master che toccano il giorno `d` e non sono già concluse.
+
+    Si guardano i singoli tratti: «16/12, 06/01/2027» sono due giorni, non tre
+    settimane di fila."""
     return [r for r in righe
-            if r["dal"] <= d <= r["al"] and "concluso" not in r["stato_evento"]]
+            if any(dal <= d <= al for dal, al in r["tratti"]) and "concluso" not in r["stato_evento"]]
 
 
 def ultimo_giorno_del_mese(d):
@@ -213,8 +189,8 @@ def main():
     dopodomani = oggi + datetime.timedelta(days=2)
 
     buste = coda_dal_remoto()
-    master = eventi_master(oggi.year)
-    occorrenze_serie = serie_ricorrenti.occorrenze_serie(oggi.year)
+    master = eventi_master()
+    occorrenze_serie = serie_ricorrenti.occorrenze_serie()
 
     print("Guardia degli imminenti — le prossime 48 ore\n")
     print(f"Oggi     : {oggi.strftime('%d/%m/%Y')} {GIORNI[oggi.weekday()]}")
@@ -309,6 +285,9 @@ def main():
                 lunghi = lunghi or esteso
                 print(f"      · [{e['id']}] {e['titolo']} — {e['luogo'][:52]} ({e['data']})"
                       + ("  ⟵ intervallo lungo: leggi la NOTA per le date vere" if esteso else ""))
+            if len(b["approvati"]) > 12:
+                print(f"      … e altri {len(b['approvati']) - 12}, righe del master: "
+                      + ", ".join(e["id"] for e in b["approvati"][12:]))
             if lunghi:
                 print("   ⚠️  Le righe segnate 'intervallo lungo' sono rassegne o mostre: qui compaiono")
                 print("       perché il loro intervallo tocca queste date, NON perché ci sia una data")

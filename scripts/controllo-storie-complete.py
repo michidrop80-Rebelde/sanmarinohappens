@@ -65,17 +65,12 @@ import subprocess
 import sys
 import unicodedata
 
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import date_evento  # noqa: E402
+
 REPO = pathlib.Path(__file__).resolve().parent.parent
 MASTER = REPO / "dati" / "calendario" / "master.md"
 GIORNI = ["Lunedì", "Martedì", "Mercoledì", "Giovedì", "Venerdì", "Sabato", "Domenica"]
-ANNO = datetime.date.today().year
-
-# Stesse regex di scripts/genera-calendario.py (tenute in sync a mano: sono
-# poche righe, duplicarle qui evita un import fragile su un modulo con un
-# trattino nel nome).
-RANGE_MESE_UNICO = re.compile(r"(?<![/.\d])(\d{1,2})\s*[–—-]\s*(\d{1,2})\s*[/.](\d{1,2})")
-DATA_COMPLETA = re.compile(r"(\d{1,2})[/.](\d{1,2})")
-
 # Righe con un intervallo più lungo di questo NON sono "lo stesso evento attivo ogni
 # giorno": sono voci-serie (Cinema nei Castelli 03-26/08, Alba sul Monte 26/07-23/08,
 # ognuna con un'occorrenza diversa ogni giorno, il dettaglio giorno-per-giorno vive nelle
@@ -96,23 +91,15 @@ def _accento_via(testo: str) -> str:
     return "".join(c for c in unicodedata.normalize("NFKD", testo) if not unicodedata.combining(c))
 
 
-def _data(giorno: int, mese: int):
-    try:
-        return datetime.date(ANNO, mese, giorno)
-    except ValueError:
-        return None
-
-
-def _estremi(campo: str):
-    m = RANGE_MESE_UNICO.search(campo)
-    if m:
-        g_inizio, g_fine, mese = int(m.group(1)), int(m.group(2)), int(m.group(3))
-        return _data(g_inizio, mese), _data(g_fine, mese)
-    tutte = DATA_COMPLETA.findall(campo)
-    if not tutte:
-        return None, None
-    return (_data(int(tutte[0][0]), int(tutte[0][1])),
-            _data(int(tutte[-1][0]), int(tutte[-1][1])))
+def _estremi(campo: str, aggiunta):
+    # giorni_nudi=False: di «21, 22, 29/08» si guarda solo l'ultima, le altre sono
+    # appuntamenti di una serie (li segue serie_ricorrenti.py).
+    tratti = date_evento.leggi_date(campo, aggiunta, giorni_nudi=False)
+    # «23–27/11, 30/11»: conta l'intervallo, non il periodo intero.
+    intervallo = next((t for t in tratti if t[0] < t[1]), None)
+    if intervallo:
+        return intervallo
+    return (tratti[0][0], tratti[-1][1]) if tratti else (None, None)
 
 
 def _pulisci(testo: str) -> str:
@@ -136,6 +123,7 @@ def eventi_approvati():
     (inizio, fine, titolo, parola_chiave)."""
     dentro = False
     eventi = []
+    aggiunta = date_evento.NASCITA_REGISTRO
     for riga in MASTER.read_text(encoding="utf-8").splitlines():
         if riga.startswith("## 🗓"):
             dentro = True
@@ -147,6 +135,7 @@ def eventi_approvati():
         celle = [c.strip() for c in riga.strip().strip("|").split("|")]
         if len(celle) < 7 or celle[0] in ("#", "---") or not celle[0][0].isdigit():
             continue
+        aggiunta = date_evento.aggiunta_riga(celle, aggiunta)
         _id, data_txt, titolo, _tipo, _luogo, stato = celle[:6]
         stato_post = celle[6]
         if titolo.startswith("~~"):
@@ -157,7 +146,7 @@ def eventi_approvati():
             continue
         if _pulisci(stato_post).lower() != "approvato":
             continue  # non ancora approvato: non è ancora compito delle storie
-        inizio, fine = _estremi(data_txt)
+        inizio, fine = _estremi(data_txt, aggiunta)
         if inizio is None:
             continue
         if fine and (fine - inizio).days > INTERVALLO_MASSIMO_EVENTO_SINGOLO:

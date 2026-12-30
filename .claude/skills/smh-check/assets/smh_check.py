@@ -49,6 +49,7 @@ GIORNI_IT = ['Lunedì', 'Martedì', 'Mercoledì', 'Giovedì', 'Venerdì', 'Sabat
 # (stessa regola-equita' di publish.py; qui usiamo il set SEVERO, /smh-check vede
 # anche fonti e immagini e puo' segnalare i casi sfumati).
 sys.path.insert(0, str(PROJECT_DEFAULT / 'scripts'))
+import date_evento  # noqa: E402  (che anno è una data scritta senza anno)
 try:
     from guardia_contenuti import PREZZI_PATTERN_SEVERO as PREZZI_PATTERN
 except Exception:
@@ -120,17 +121,23 @@ def giorno_it(d):
     return GIORNI_IT[d.weekday()]
 
 
-def date_dalla_caption(caption, anno_default):
-    """Ritorna una lista di (testo_data, giorno_settimana) per ogni data trovata."""
+def date_dalla_caption(caption, pubblicazione):
+    """Ritorna una lista di (testo_data, giorno_settimana) per ogni data trovata.
+    Senza anno scritto conta il giorno di pubblicazione: «1/01» in un post del 31/12/2026
+    e' il Capodanno 2027."""
     fuori = []
     visti = set()
     for m in DATA_PATTERN.finditer(caption or ''):
         g, mth, y = m.group(1), m.group(2), m.group(3)
-        anno = int(y) if y else anno_default
-        try:
-            d = datetime(anno, int(mth), int(g)).date()
-        except ValueError:
-            continue
+        if y:
+            try:
+                d = datetime(int(y), int(mth), int(g)).date()
+            except ValueError:
+                continue
+        else:
+            d = date_evento.data_senza_anno(int(g), int(mth), pubblicazione)
+            if d is None:
+                continue
         chiave = (d.day, d.month, d.year)
         if chiave in visti:
             continue
@@ -269,9 +276,8 @@ def stampa_dossier(queue, project):
         try:
             dp = datetime.strptime(dp_raw, '%Y-%m-%d').date()
             dp_g = giorno_it(dp)
-            anno = dp.year
         except (ValueError, TypeError):
-            dp, dp_g, anno = None, '(data non valida!)', 2026
+            dp, dp_g = None, '(data non valida!)'
 
         print(f"  tipo: {tipo}   |   data_pubblicazione: {dp_raw} ({dp_g})")
         print(f"  titolo: {titolo}")
@@ -282,7 +288,7 @@ def stampa_dossier(queue, project):
 
         # giorno-settimana delle date nella caption (da confrontare col giorno stampato)
         if tipo != 'storia' and caption:
-            dc = date_dalla_caption(caption, anno)
+            dc = date_dalla_caption(caption, dp or datetime.now().date())
             if dc:
                 print("  date nella caption → giorno reale (Python):")
                 for et, g in dc:
