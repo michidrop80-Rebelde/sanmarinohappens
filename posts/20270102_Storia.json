@@ -1,0 +1,21 @@
+{
+ "tipo": "storia",
+ "data_pubblicazione": "2027-01-02",
+ "ora_pubblicazione": "07:00",
+ "titolo_evento": "Storie del 2 gennaio",
+ "immagini": [
+  "20270102_Storia_1.png",
+  "20270102_Storia_2.png",
+  "20270102_Storia_3.png"
+ ],
+ "user_tags": {
+  "20270102_Storia_1.png": [
+   {
+    "username": "visitsanmarino",
+    "x": 0.5,
+    "y": 0.78
+   }
+  ]
+ },
+ "nota": "Catena 01/01/2027, Step 2-bis: (1) Natale delle Meraviglie r.166 10:30; (2) Casole r.262 19:30; (3) Acquaviva r.282 20:30. Mazzo singolo pag. 7-9; copia DAHfaVQqx9s."
+}
